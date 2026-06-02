@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Planfix Scenario Watcher",
+  "description": "Отслеживает сохранение сценариев Planfix и передаёт URL в локальную очередь.",
+  "version": "0.1.0",
+  "permissions": [
+    "nativeMessaging",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "https://*.planfix.ru/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.planfix.ru/*"
+      ],
+      "js": [
+        "content-script.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

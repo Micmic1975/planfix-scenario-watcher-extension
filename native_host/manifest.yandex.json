@@ -1,0 +1,9 @@
+{
+  "name": "com.planfixtools.scenario_watcher",
+  "description": "Planfix Scenario Watcher Native Host",
+  "path": "C:\\PlanfixTools\\planfix_scenario_watcher_extension\\native_host\\planfix_scenario_watcher_host.cmd",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://REPLACE_WITH_EXTENSION_ID/"
+  ]
+}
